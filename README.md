@@ -1,0 +1,2 @@
+# profile-fajri
+bawa adem
